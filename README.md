@@ -26,6 +26,12 @@ El [Solidity histórico conservado en este repositorio](https://github.com/ten-i
 
 Son observaciones de la fuente local, no una demostración de que el bytecode de esta dirección sea idéntico a esa fuente ni de que haya ocurrido pérdida de fondos. La correspondencia fuente/bytecode, el propietario actual y la solvencia de este contrato histórico requieren comprobación independiente. No utilizar como referencia de seguridad ni enviar fondos a partir de esta documentación. La quema del NFT no es reversible; recuperar ETH y restaurar el NFT son operaciones distintas.
 
+## Continuidad del diseño económico de TEN.IO
+
+Según la planificación actual del autor, UMBRAL es la excepción introductoria: su emisión histórica máxima es de 1.000 NFT, con 0,012 ETH de precio de emisión y 0,01 ETH de reembolso definido por el contrato al quemar correctamente. La referencia original de 0,12 ETH de emisión y 0,10 ETH de valor recuperable sigue siendo el punto de partida previsto para las colecciones posteriores. Algunas podrían incorporar un respaldo superior; sus importes concretos, condiciones y contratos todavía no están definidos.
+
+La continuidad del modelo económico no supone reutilizar esta implementación histórica ni sus permisos de retirada. Cada nueva colección requerirá sus propias condiciones publicadas, comprobaciones de reservas, pruebas de ejecución y revisión antes de desplegarse. No es una oferta, una garantía de liquidez ni una promesa de rendimiento. ERC-8060 no prescribe estos importes.
+
 ## 📦 Fragmento oficial: Crack in the Silence
 
 ### 🎨 Metadata JSON
